@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "target": "ES2020",
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "strict": true,
+        "skipLibCheck": true,
+        "allowImportingTsExtensions": true,
+        "noEmit": false,
+        "declaration": true,
+        "emitDeclarationOnly": true,
+        "outDir": "dist",
+        "declarationDir": "dist",
+        "ignoreDeprecations": "6.0"
+    },
+    "include": ["./**/*.ts", "./**/*.vue"],
+    "exclude": ["vite.config.ts"]
+}
