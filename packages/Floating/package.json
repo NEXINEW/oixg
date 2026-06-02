@@ -14,7 +14,8 @@
         }
     },
     "files": [
-        "dist"
+        "dist",
+        "README.md"
     ],
     "scripts": {
         "build": "vite build && npm run build:types",
@@ -27,7 +28,15 @@
         "dropdown",
         "tooltip",
         "hovercard",
-        "vue3"
+        "popper",
+        "vue3",
+        "vue",
+        "composable",
+        "浮层",
+        "下拉菜单",
+        "提示框",
+        "悬浮卡片",
+        "弹出层"
     ],
     "author": "严硕",
     "license": "MIT",
