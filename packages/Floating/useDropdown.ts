@@ -42,7 +42,8 @@ export function useDropdown(options: UseDropdownOptions = {}) {
         if (isOpen.value) {
             close()
         } else {
-            open()
+            closeOthers()
+            isOpen.value = true
         }
     }
 
